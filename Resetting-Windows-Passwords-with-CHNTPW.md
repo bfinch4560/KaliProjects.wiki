@@ -6,7 +6,7 @@ In most cases, if you are using a Active Directory service on your network it is
 
 I have successfully regained access to machines running both Windows 8 and 10. 
 
-**This should only be used on machines you have rightful access to work on.**
+**This should only be used on machines you have explicit permission to work on.**
 
 This is a relatively easy operation but assumes you have the ability to:
 
